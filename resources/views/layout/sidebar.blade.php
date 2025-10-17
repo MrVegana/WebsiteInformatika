@@ -1,26 +1,25 @@
 <div class="sidebar">
-        <!-- insert your sidebar items here -->
-        <h3>Latest News</h3>
-        <h4>New Website Launched</h4>
-        <h5>January 1st, 2010</h5>
-        <p>2010 sees the redesign of our website. Take a look around and let us know what you think.<br /><a href="#">Read more</a></p>
-        <p></p>
-        <h4>New Website Launched</h4>
-        <h5>January 1st, 2010</h5>
-        <p>2010 sees the redesign of our website. Take a look around and let us know what you think.<br /><a href="#">Read more</a></p>
-        <h3>Useful Links</h3>
-        <ul>
-          <li><a href="#">link 1</a></li>
-          <li><a href="#">link 2</a></li>
-          <li><a href="#">link 3</a></li>
-          <li><a href="#">link 4</a></li>
-        </ul>
-        <h3>Search</h3>
-        <form method="post" action="#" id="search_form">
-          <p>
-            <input class="search" type="text" name="search_field" value="Enter keywords....." />
-            <input name="search" type="image" style="border: 0; margin: 0 0 -9px 5px;" src="style/search.png" alt="Search" title="Search" />
-          </p>
-        </form>
-      </div>
-      <div id="content">
+  <h2>Latest News</h2>
+
+  <article class="news-item">
+    <h3>AI Bantu Produktivitas Kampus</h3>
+    <p><em>October 17, 2025</em></p>
+    <p>Implementasi AI untuk otomatisasi penilaian dan analisis plagiarisme mulai diuji di beberapa program studi.</p>
+    <a class="readmore" href="https://www.kompas.com/" target="_blank" rel="noopener">Read more</a>
+  </article>
+
+  <article class="news-item">
+    <h3>Workshop Laravel 12 untuk Pemula</h3>
+    <p><em>October 20, 2025</em></p>
+    <p>Komunitas kampus mengadakan workshop routing, Blade, dan CRUD sederhana memakai Laravel 12.</p>
+    <a class="readmore" href="https://tekno.kompas.com/" target="_blank" rel="noopener">Read more</a>
+  </article>
+
+  <h2>Useful Links</h2>
+  <ul class="useful-links">
+    <li>🔗 <a href="https://laravel.com/docs/12.x" target="_blank" rel="noopener">Laravel Docs</a></li>
+    <li>🔗 <a href="https://developer.mozilla.org/en-US/docs/Web" target="_blank" rel="noopener">MDN Web Docs</a></li>
+    <li>🔗 <a href="https://getbootstrap.com/docs/5.3/getting-started/introduction/" target="_blank" rel="noopener">Bootstrap 5</a></li>
+    <li>🔗 <a href="https://tailwindcss.com/docs" target="_blank" rel="noopener">Tailwind CSS</a></li>
+  </ul>
+</div>

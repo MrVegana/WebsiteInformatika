@@ -1,8 +1,8 @@
 @extends('layout.layout')
 
 @section('content')
-  <h1>Data Mahasiswa</h1>
-  <p>Contoh daftar mahasiswa aktif (dummy data untuk UTS).</p>
+  <h1>Mahasiswa</h1>
+  <p>Data singkat mahasiswa aktif & aktivitas kemahasiswaan.</p>
 
   <table border="1" cellpadding="6">
     <tr><th>NIM</th><th>Nama</th><th>Kelas</th><th>Minat</th></tr>
@@ -11,9 +11,9 @@
     <tr><td>2401003</td><td>Christabella</td><td>IF-2024</td><td>Data</td></tr>
   </table>
 
-  <h2>Prestasi</h2>
+  <h2>Organisasi & Prestasi</h2>
   <ul>
-    <li>Juara 2 Hackathon Kampus 2025</li>
-    <li>Finalis UI/UX National Challenge</li>
+    <li>HIMTI — Divisi Riset.</li>
+    <li>Finalis UI/UX National Challenge 2025.</li>
   </ul>
 @endsection

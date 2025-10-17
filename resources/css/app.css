@@ -1,39 +1,8 @@
-/* NAV ANIMATION */
-.nav { display:flex; gap:18px; }
-.nav li { list-style:none; }
-.nav a {
-  position: relative;
-  display: inline-block;
-  padding: 12px 18px;
-  color: #fff;
-  letter-spacing: .5px;
-  text-decoration: none;
-  transition: color .25s ease;
-}
-
-/* garis bawah (pseudo-element) */
-.nav a::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  bottom: -8px;               /* sesuaikan agar pas dengan tema */
-  width: 0;
-  height: 2px;
-  background: #ffffff;
-  transform: translateX(-50%);
-  transition: width .25s ease, background .25s ease;
-  opacity: .9;
-}
-
-/* efek saat hover: garis melebar */
-.nav a:hover::after { width: 70%; }
-
-/* link aktif: warna & garis penuh */
-.nav a.active { color: #111; background: #fff; }     /* tab aktif putih ala screenshot-mu */
-.nav a.active::after { width: 100%; background: #111; }
-
-/* opsional: highlight saat focus (aksesibilitas) */
-.nav a:focus-visible {
-  outline: 2px dashed #fff;
-  outline-offset: 4px;
-}
+.sidebar h2 { margin: 0 0 12px; font-size: 22px; }
+.news-item { margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid #eaeaea; }
+.news-item h3 { margin: 0 0 4px; font-size: 16px; }
+.news-item p { margin: 6px 0; line-height: 1.4; }
+.readmore { font-weight: 600; text-decoration: none; }
+.readmore:hover { text-decoration: underline; }
+.useful-links { list-style: none; padding-left: 0; }
+.useful-links li { margin: 6px 0; }

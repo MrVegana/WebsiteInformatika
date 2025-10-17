@@ -2,21 +2,18 @@
 
 @section('content')
   <h1>INFORMATIKA</h1>
-  <p>Selamat datang di situs Informatika. Ini adalah prototipe UTS yang menampilkan profil program studi, data mahasiswa, kurikulum, dan riset.</p>
+  <p>Selamat datang di Website Informatika. Prototipe UTS ini berisi profil prodi, kurikulum, data mahasiswa, dan aktivitas riset.</p>
 
   <h2>Highlight</h2>
   <ul>
-    <li><strong>Akreditasi:</strong> Baik Sekali</li>
-    <li><strong>Kurikulum:</strong> MBKM-ready, fokus AI & Web</li>
-    <li><strong>Laboratorium:</strong> Jaringan, AI/ML, Rekayasa Perangkat Lunak</li>
+    <li><strong>Fokus:</strong> Rekayasa Perangkat Lunak, Web, dan AI.</li>
+    <li><strong>Akreditasi:</strong> Baik Sekali.</li>
+    <li><strong>Fasilitas:</strong> Lab AI/ML, Jaringan, dan RPL.</li>
   </ul>
 
   <h2>Agenda Terdekat</h2>
   <ol>
-    <li>Seminar “AI untuk Industri” — 25 Okt</li>
-    <li>Ujian Tengah Semester — 28–31 Okt</li>
+    <li>Seminar “AI untuk Industri” — 25 Okt.</li>
+    <li>UTS Minggu Ini — cek jadwal prodi.</li>
   </ol>
-
-  <p><a href="{{ route('profil') }}">Lihat Profil Program Studi →</a></p>
 @endsection
-  
