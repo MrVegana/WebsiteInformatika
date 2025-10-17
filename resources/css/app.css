@@ -1,0 +1,39 @@
+/* NAV ANIMATION */
+.nav { display:flex; gap:18px; }
+.nav li { list-style:none; }
+.nav a {
+  position: relative;
+  display: inline-block;
+  padding: 12px 18px;
+  color: #fff;
+  letter-spacing: .5px;
+  text-decoration: none;
+  transition: color .25s ease;
+}
+
+/* garis bawah (pseudo-element) */
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -8px;               /* sesuaikan agar pas dengan tema */
+  width: 0;
+  height: 2px;
+  background: #ffffff;
+  transform: translateX(-50%);
+  transition: width .25s ease, background .25s ease;
+  opacity: .9;
+}
+
+/* efek saat hover: garis melebar */
+.nav a:hover::after { width: 70%; }
+
+/* link aktif: warna & garis penuh */
+.nav a.active { color: #111; background: #fff; }     /* tab aktif putih ala screenshot-mu */
+.nav a.active::after { width: 100%; background: #111; }
+
+/* opsional: highlight saat focus (aksesibilitas) */
+.nav a:focus-visible {
+  outline: 2px dashed #fff;
+  outline-offset: 4px;
+}

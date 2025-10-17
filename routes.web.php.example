@@ -1,0 +1,10 @@
+<?php
+use Illuminate\Support\Facades\Route;
+
+Route::get('/', fn() => view('pages.beranda'));
+Route::get('/profil', fn() => view('pages.profil'));
+Route::get('/pendidikan', fn() => view('pages.pendidikan'));
+Route::get('/riset', fn() => view('pages.riset'));
+Route::get('/mahasiswa', fn() => view('pages.mahasiswa'));
+Route::get('/berita', fn() => view('pages.berita'));
+Route::get('/lainnya', fn() => view('pages.lainnya'));
