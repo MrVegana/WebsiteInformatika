@@ -13,3 +13,6 @@ Route::get('/lain-lainnya', fn () => view('lain_lainnya.lain'))->name('lainnya')
 
 // Tambahkan redirect agar /Beranda (B besar) tetap jalan
 Route::get('/Beranda', fn () => redirect()->route('beranda'));
+
+// admiin
+Route::get('/admin', fn () => view('admin.mahasiswa.index'))->name('admin');
