@@ -1,25 +1,35 @@
 <div class="sidebar">
-  <h2>Latest News</h2>
+    <h3>Berita Terbaru</h3>
 
-  <article class="news-item">
-    <h3>AI Bantu Produktivitas Kampus</h3>
-    <p><em>October 17, 2025</em></p>
-    <p>Implementasi AI untuk otomatisasi penilaian dan analisis plagiarisme mulai diuji di beberapa program studi.</p>
-    <a class="readmore" href="https://www.kompas.com/" target="_blank" rel="noopener">Read more</a>
-  </article>
+    <h4>Bahasa Inggris Jadi Mapel Wajib SD</h4>
+    <h5>17 Oktober 2025</h5>
+    <p>
+        Kemendikbudristek menyiapkan guru dan skema agar lulusan SD memiliki daya saing global melalui mata pelajaran Bahasa Inggris.
+        <br /><a href="https://www.kompas.com/edu/read/2025/10/17/143137371/bahasa-inggris-jadi-mapel-wajib-sd-mendikdasmen-siapkan-lulusan-berdaya" target="_blank">Read more</a>
+    </p>
 
-  <article class="news-item">
-    <h3>Workshop Laravel 12 untuk Pemula</h3>
-    <p><em>October 20, 2025</em></p>
-    <p>Komunitas kampus mengadakan workshop routing, Blade, dan CRUD sederhana memakai Laravel 12.</p>
-    <a class="readmore" href="https://tekno.kompas.com/" target="_blank" rel="noopener">Read more</a>
-  </article>
+    <p></p>
 
-  <h2>Useful Links</h2>
-  <ul class="useful-links">
-    <li>🔗 <a href="https://laravel.com/docs/12.x" target="_blank" rel="noopener">Laravel Docs</a></li>
-    <li>🔗 <a href="https://developer.mozilla.org/en-US/docs/Web" target="_blank" rel="noopener">MDN Web Docs</a></li>
-    <li>🔗 <a href="https://getbootstrap.com/docs/5.3/getting-started/introduction/" target="_blank" rel="noopener">Bootstrap 5</a></li>
-    <li>🔗 <a href="https://tailwindcss.com/docs" target="_blank" rel="noopener">Tailwind CSS</a></li>
-  </ul>
+    <h4>SMK Salurkan Lulusan dari Keluarga Menengah Bawah</h4>
+    <h5>17 Oktober 2025</h5>
+    <p>
+        SMK Lingga Kencana Depok berhasil menyalurkan lulusannya untuk bekerja di industri, meski mayoritas siswanya dari keluarga prasejahtera.
+        <br /><a href="https://www.kompas.com/edu/read/2025/10/17/185339871/mayoritas-siswanya-dari-keluarga-menengah-bawah-smk-ini-salurkan-lulusan" target="_blank">Read more</a>
+    </p>
+
+    <h3>Useful Links</h3>
+    <ul>
+        <li><a href="#">link 1</a></li>
+        <li><a href="#">link 2</a></li>
+        <li><a href="#">link 3</a></li>
+        <li><a href="#">link 4</a></li>
+    </ul>
+
+    <h3>Search</h3>
+    <form method="post" action="#" id="search_form">
+        <p>
+            <input class="search" type="text" name="search_field" value="Enter keywords....." />
+            <input name="search" type="image" style="border: 0; margin: 0 0 -9px 5px;" src="style/search.png" alt="Search" title="Search" />
+        </p>
+    </form>
 </div>

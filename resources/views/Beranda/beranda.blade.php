@@ -1,19 +1,17 @@
-@extends('layout.layout')
-
+@extends('Layout.layout')
 @section('content')
-  <h1>INFORMATIKA</h1>
-  <p>Selamat datang di Website Informatika. Prototipe UTS ini berisi profil prodi, kurikulum, data mahasiswa, dan aktivitas riset.</p>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Jurusan Informatika</title>
+</head>
+<body>
 
-  <h2>Highlight</h2>
-  <ul>
-    <li><strong>Fokus:</strong> Rekayasa Perangkat Lunak, Web, dan AI.</li>
-    <li><strong>Akreditasi:</strong> Baik Sekali.</li>
-    <li><strong>Fasilitas:</strong> Lab AI/ML, Jaringan, dan RPL.</li>
-  </ul>
+    <p>
+        <b>Jurusan Informatika</b> Merupakan Salah Satu Jurusan Yang Paling Dicari Oleh Calon Mahasiswa Di Indonesia Karena Di <i>Era Digital Sekarang</i>, <b>Ilmu Komputer</b> Menjadi Salah Satu Ilmu Esensial Yang Harus Dipelajari Semua Orang. Teknik Informatika Merupakan Salah Satu Jurusan Pendidikan Tingkat Perguruan Tinggi Yang Mempelajari Serta Menerapkan Prinsip-Prinsip Ilmu Komputer Dan Analisis Matematis Dalam Perancangan, Pengujian, Pengembangan, Dan Evaluasi Sistem Operasi, Perangkat Lunak (Software), Dan Kinerja Komputer. Dalam Kata Lain, Bidang Studi Ini Akan Melakukan Pembahasan Terkait Pengolahan Data Dengan Memanfaatkan Teknologi Komputer Yang Menggunakan Prinsip Dan Proses Logika. Bila Memutuskan Untuk Memilih Jurusan Teknik Informatika, Maka Kamu Akan Cukup Banyak Berkutat Dengan Pemrograman (Programming), Pengembangan Perangkat Lunak (Software), Dan Teknologi Jaringan Komputer. Pada Dasarnya, Kamu Akan Menjadi Penerjemah Suatu Ide Yang Harus Dituangkan Dalam Bentuk Digital Menggunakan Bahasa Pemrograman Tertentu.
+    </p>
 
-  <h2>Agenda Terdekat</h2>
-  <ol>
-    <li>Seminar “AI untuk Industri” — 25 Okt.</li>
-    <li>UTS Minggu Ini — cek jadwal prodi.</li>
-  </ol>
+</body>
+</html>
 @endsection

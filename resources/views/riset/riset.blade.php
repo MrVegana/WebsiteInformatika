@@ -1,21 +1,17 @@
 @extends('layout.layout')
-
 @section('content')
-  <h1>Riset & Publikasi</h1>
 
-  <h2>Kelompok Riset</h2>
-  <ul>
-    <li>AI & Machine Learning</li>
-    <li>Software Engineering</li>
-    <li>Computer Networks & Security</li>
-  </ul>
+<h2>Area Riset & Penelitian</h2>
+<hr>
+<p>
+    Dosen dan mahasiswa di Jurusan Informatika aktif terlibat dalam kegiatan penelitian untuk mengembangkan solusi inovatif dalam berbagai bidang. Kami mendorong kolaborasi antara akademisi dan industri untuk menghasilkan riset yang berdampak.
+</p>
+<h4>Fokus Riset Utama:</h4>
+<ul>
+    <li><strong>Kecerdasan Buatan (AI):</strong> Penelitian tentang machine learning, deep learning, dan pemrosesan bahasa alami.</li>
+    <li><strong>Keamanan Siber (Cybersecurity):</strong> Pengembangan metode untuk mengamankan jaringan dan sistem dari ancaman siber.</li>
+    <li><strong>Rekayasa Perangkat Lunak (Software Engineering):</strong> Riset mengenai metodologi pengembangan perangkat lunak yang efisien dan efektif.</li>
+    <li><strong>Internet of Things (IoT):</strong> Inovasi dalam pengembangan perangkat terhubung untuk berbagai aplikasi pintar.</li>
+</ul>
 
-  <h2>Publikasi Terbaru</h2>
-  <ol>
-    <li>“Deteksi Emosi Menggunakan CNN” — Jurnal Komputasi, 2025</li>
-    <li>“Arsitektur Microservices untuk UMKM” — Prosiding SNTI, 2025</li>
-  </ol>
-
-  <h2>Kolaborasi</h2>
-  <p>Kerja sama dengan industri lokal untuk capstone dan magang.</p>
 @endsection

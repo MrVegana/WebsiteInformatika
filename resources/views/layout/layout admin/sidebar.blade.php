@@ -27,7 +27,7 @@
                   <a
                     class="nav-link d-flex align-items-center gap-2 active"
                     aria-current="page"
-                    href="#"
+                    href="admin"
                   >
                     <svg class="bi" aria-hidden="true">
                       <use xlink:href="#house-fill"></use>
@@ -36,19 +36,19 @@
                   </a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link d-flex align-items-center gap-2" href="#">
+                  <a class="nav-link d-flex align-items-center gap-2" href="/mahasiswa">
                     <svg class="bi" aria-hidden="true">
                       <use xlink:href="#file-earmark"></use>
                     </svg>
-                    Orders
+                    Mahasiswa
                   </a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link d-flex align-items-center gap-2" href="#">
+                  <a class="nav-link d-flex align-items-center gap-2" href="/pegawai">
                     <svg class="bi" aria-hidden="true">
                       <use xlink:href="#cart"></use>
                     </svg>
-                    Products
+                    Pegawai
                   </a>
                
                 </li>
@@ -56,7 +56,7 @@
               <hr class="my-3" />
               <ul class="nav flex-column mb-auto">
                 <li class="nav-item">
-                  <a class="nav-link d-flex align-items-center gap-2" href="#">
+                  <a class="nav-link d-flex align-items-center gap-2" href="/pegawai/">
                     <svg class="bi" aria-hidden="true">
                       <use xlink:href="#gear-wide-connected"></use>
                     </svg>
@@ -75,3 +75,12 @@
             </div>
           </div>
         </div>
+<li class="nav-item">
+  <a class="nav-link d-flex align-items-center gap-2" href="{{ url('/logout') }}">
+    <svg class="bi" aria-hidden="true">
+      <use xlink:href="#door-closed"></use>
+    </svg>
+    Sign out
+  </a>
+</li>
+

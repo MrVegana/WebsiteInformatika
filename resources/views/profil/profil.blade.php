@@ -1,22 +1,13 @@
 @extends('layout.layout')
-
 @section('content')
-  <h1>Profil Program Studi</h1>
 
-  <h2>Visi</h2>
-  <p>Menjadi program studi Informatika yang unggul dalam rekayasa perangkat lunak dan kecerdasan buatan.</p>
+<h2>Profil Jurusan Informatika</h2>
+<hr>
+<p>
+    Jurusan Teknik Informatika adalah bidang ilmu yang mendalami tentang bagaimana menggunakan teknologi komputer secara optimal untuk menangani masalah transformasi atau pengolahan data dengan proses logika yang sistematis. Mahasiswa akan belajar konsep-konsep inti dalam ilmu komputer, mulai dari perancangan sistem, kecerdasan buatan, rekayasa perangkat lunak, hingga keamanan siber.
+</p>
+<p>
+    Visi kami adalah menjadi program studi unggulan yang menghasilkan lulusan yang kompeten, inovatif, dan mampu bersaing secara global dalam bidang teknologi informasi, serta menjunjung tinggi nilai-nilai etika profesi.
+</p>
 
-  <h2>Misi</h2>
-  <ul>
-    <li>Menghasilkan lulusan kompeten dan beretika.</li>
-    <li>Melaksanakan penelitian terapan di bidang AI & Web.</li>
-    <li>Berperan aktif dalam pengabdian kepada masyarakat.</li>
-  </ul>
-
-  <h2>Struktur Organisasi</h2>
-  <table border="1" cellpadding="6">
-    <tr><th>Jabatan</th><th>Nama</th></tr>
-    <tr><td>Ketua Prodi</td><td>Ary Budi Warsito S.kom M.kom</td></tr>
-    <tr><td>Dekan Fakultas</td><td>Prya Artha Widjaja S.T M.IT </td></tr>
-  </table>
 @endsection

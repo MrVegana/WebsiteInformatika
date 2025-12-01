@@ -1,18 +1,79 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\PegawaiController;
+// 1. TAMBAHKAN INI
+use App\Http\Controllers\MahasiswaController;
+use App\Http\Controllers\AuthController;
 
-Route::redirect('/', '/beranda'); // redirect root ke beranda
 
-Route::get('/beranda', fn () => view('Beranda.beranda'))->name('beranda');
-Route::get('/profil', fn () => view('profil.profil'))->name('profil');
-Route::get('/mahasiswa', fn () => view('mahasiswa.mhs'))->name('mahasiswa');
-Route::get('/pendidikan', fn () => view('pendidikan.pendidikan'))->name('pendidikan');
-Route::get('/riset', fn () => view('riset.riset'))->name('riset');
-Route::get('/lain-lainnya', fn () => view('lain_lainnya.lain'))->name('lainnya');
+// BERANDA
+Route::get('/', function () {
+    return view('Beranda.beranda');//beranda.blade.php
+});
 
-// Tambahkan redirect agar /Beranda (B besar) tetap jalan
-Route::get('/Beranda', fn () => redirect()->route('beranda'));
+// PROFIL
+Route::get('/profil', function () {
+    return view('profil.profil');
+});
 
-// admiin
-Route::get('/admin', fn () => view('admin.mahasiswa.index'))->name('admin');
+// MAHASISWA (STATIS)
+// 2. KOMENTARI ATAU HAPUS RUTE INI (KARENA AKAN DIGANTI OLEH CONTROLLER)
+/*
+Route::get('/mahasiswa', function () {
+    return view('mahasiswa.mhs');
+});
+*/
+
+// RISET
+Route::get('/riset', function () {
+    return view('riset.riset');
+});
+
+// LAINNYA
+Route::get('/lain', function () {
+    return view('lain_lainnya.lain');
+});
+
+// PENDIDIKAN
+Route::get('/pendidikan', function () {
+    return view('pendidikan.pendidikan');
+});
+
+
+
+
+
+// ADMIN
+Route::get('/admin', function () {
+    return view('admin.beranda.index');
+});
+
+// PEGAWAI
+Route::get('/pegawai',[PegawaiController::class, 'index']);
+Route::get('/pegawai/tambah',[PegawaiController::class, 'tambah']);
+Route::post('/pegawai/store',[PegawaiController::class, 'store']);
+Route::get('/pegawai/edit/{id}',[PegawaiController::class, 'edit']);
+Route::post('/pegawai/update/{id}',[PegawaiController::class, 'update']);
+Route::get('/pegawai/hapus/{id}',[PegawaiController::class, 'hapus']);
+Route::post('/pegawai/cari/',[PegawaiController::class, 'cari']);
+
+
+// 3. TAMBAHKAN SEMUA RUTE MAHASISWA (Salin dari Pegawai)
+Route::get('/mahasiswa',[MahasiswaController::class, 'index']);
+Route::get('/mahasiswa/tambah',[MahasiswaController::class, 'tambah']);
+Route::post('/mahasiswa/store',[MahasiswaController::class, 'store']);
+Route::get('/mahasiswa/edit/{id}',[MahasiswaController::class, 'edit']);
+Route::post('/mahasiswa/update/{id}',[MahasiswaController::class, 'update']);
+Route::get('/mahasiswa/hapus/{id}',[MahasiswaController::class, 'hapus']);
+
+// 4. TAMBAHKAN RUTE REGISTRASI
+Route::get('/daftar',[AuthController::class, 'registrationForm']);
+Route::post('/daftar',[AuthController::class, 'register']);
+
+// 5. TAMBAHKAN RUTE LOGIN
+Route::get('/login',[AuthController::class, 'loginForm'])->name('login');
+Route::post('/login',[AuthController::class, 'login']);
+
+// 6. TAMBAHKAN RUTE LOGOUT
+Route::post('/logout',[AuthController::class, 'logout']);

@@ -1,19 +1,17 @@
 @extends('layout.layout')
-
 @section('content')
-  <h1>Mahasiswa</h1>
-  <p>Data singkat mahasiswa aktif & aktivitas kemahasiswaan.</p>
 
-  <table border="1" cellpadding="6">
-    <tr><th>NIM</th><th>Nama</th><th>Kelas</th><th>Minat</th></tr>
-    <tr><td>2401001</td><td>Justin Christian Adam</td><td>IF-2024</td><td>Web & UI/UX</td></tr>
-    <tr><td>2401002</td><td>Richard</td><td>IF-2024</td><td>Backend</td></tr>
-    <tr><td>2401003</td><td>Christabella</td><td>IF-2024</td><td>Data</td></tr>
-  </table>
+<h2>Kegiatan Mahasiswa</h2>
+<hr>
+<p>
+    Kehidupan sebagai mahasiswa Informatika tidak hanya seputar kegiatan akademik. Terdapat berbagai Unit Kegiatan Mahasiswa (UKM) dan himpunan yang menjadi wadah bagi mahasiswa untuk menyalurkan minat, bakat, dan memperluas jaringan.
+</p>
+<h4>Kegiatan Unggulan:</h4>
+<ul>
+    <li><strong>Himpunan Mahasiswa Informatika (HIMAFOR):</strong> Organisasi inti yang menaungi seluruh mahasiswa Informatika.</li>
+    <li><strong>Kelompok Studi:</strong> Terdapat kelompok studi yang fokus pada bidang tertentu seperti Web Development, Mobile Programming, dan Competitive Programming.</li>
+    <li><strong>Seminar dan Workshop:</strong> Secara rutin diadakan seminar dengan menghadirkan para pakar dari industri teknologi.</li>
+    <li><strong>Kompetisi:</strong> Mahasiswa didorong untuk mengikuti berbagai kompetisi di tingkat nasional maupun internasional.</li>
+</ul>
 
-  <h2>Organisasi & Prestasi</h2>
-  <ul>
-    <li>HIMTI — Divisi Riset.</li>
-    <li>Finalis UI/UX National Challenge 2025.</li>
-  </ul>
 @endsection

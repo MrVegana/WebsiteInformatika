@@ -1,22 +1,29 @@
 @extends('layout.layout')
-
 @section('content')
-  <h1>Lainnya</h1>
 
-  <h2>Fasilitas</h2>
-  <ul>
-    <li>Ruang kelas multimedia & Wi-Fi</li>
-    <li>Perpustakaan digital</li>
-    <li>Laboratorium AI/ML & RPL</li>
-  </ul>
+<h2>Info Lainnya</h2>
+<hr>
+<h4>Prospek Karir Lulusan</h4>
+<p>
+    Lulusan Jurusan Informatika memiliki prospek karir yang sangat luas dan menjanjikan di era digital ini. Beberapa jalur karir yang populer antara lain:
+</p>
+<ul>
+    <li>Software Developer / Engineer</li>
+    <li>Web Developer (Front-end, Back-end, Full-stack)</li>
+    <li>Database Administrator</li>
+    <li>Spesialis Keamanan Siber</li>
+    <li>Analis Sistem (System Analyst)</li>
+    <li>Konsultan IT</li>
+    <li>Data Scientist</li>
+</ul>
+<br>
+<h4>Kontak Program Studi</h4>
+<p>
+    Jika Anda memiliki pertanyaan lebih lanjut, jangan ragu untuk menghubungi kami melalui:
+</p>
+<p>
+    Email: info@matanauniversity.ac.id <br>
+    Telepon: (021) 123-4567
+</p>
 
-  <h2>Kontak</h2>
-  <p>Email: <a href="mailto:info@matanauniversity.ac.id">info@matanauniversity.ac.id</a></p>
-  <p>Alamat: Matana University Tower, Jl. CBD Barat Kav. 1, Gading Serpong, Tangerang, Banten - 15810</p>
-
-  <h2>FAQ</h2>
-  <details>
-    <summary>Bagaimana prosedur pendaftaran?</summary>
-    <p>Ikuti jalur PMB di situs resmi, unggah berkas, lalu ikuti tes.</p>
-  </details>
 @endsection
