@@ -2,6 +2,8 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\PegawaiController;
+use App\Http\Controllers\ProductController; 
+
 // 1. TAMBAHKAN INI
 use App\Http\Controllers\MahasiswaController;
 use App\Http\Controllers\AuthController;
@@ -77,3 +79,6 @@ Route::post('/login',[AuthController::class, 'login']);
 
 // 6. TAMBAHKAN RUTE LOGOUT
 Route::post('/logout',[AuthController::class, 'logout']);
+
+// PRODUK
+Route::resource('products', ProductController::class);
